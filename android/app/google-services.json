@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "653002573039",
+    "project_id": "hanimur-app",
+    "storage_bucket": "hanimur-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:653002573039:android:ff5423a3452f928261471a",
+        "android_client_info": {
+          "package_name": "com.example.finance_warehouse_warung_hanimur"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMQeNhehSaz0MQYr2WAs01sWN9y2xo9tQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

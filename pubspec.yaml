@@ -1,0 +1,48 @@
+name: finance_warehouse_warung_hanimur
+description: "Sistem Manajemen Keuangan & Gudang Warung Nasi Hanimur"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # --- DATABASE & AUTH ---
+  firebase_core: ^3.1.1
+  firebase_auth: ^5.1.1
+  cloud_firestore: ^5.0.2
+
+  # --- UI & FORMATTING ---
+  intl: ^0.19.0        # Format Rupiah & Tanggal
+  fl_chart: ^0.68.0    # Grafik Laporan
+  google_fonts: ^6.2.1 # Biar tampilan lebih mewah (Poppins/Montserrat)
+
+  # --- HARDWARE ---
+  blue_thermal_printer: ^1.2.3 # Cetak Struk Bluetooth
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  # Library buat ganti icon aplikasi secara otomatis
+  flutter_launcher_icons: ^0.13.1
+
+# KONFIGURASI ICON APLIKASI (Biar logo burung Flutter hilang)
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo_finance_hanimur.png"
+  min_sdk_android: 21 
+  adaptive_icon_background: "#0D1B2A" # Warna Midnight Blue kamu
+  adaptive_icon_foreground: "assets/logo_finance_hanimur.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo_finance_hanimur.png
